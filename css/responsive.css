@@ -1,0 +1,170 @@
+/* MARA DESIGN — adaptations selon la taille de l’écran (téléphone, tablette, ordinateur) et le type de pointeur */
+@media (max-width: 900px) {
+  nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: #fff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 20px 18px;
+    border-bottom: 1px solid #dde4ee;
+  }
+  nav.o {
+    display: flex;
+  }
+  nav a {
+    padding: 12px 0;
+    border-bottom: 1px solid #eef2f7;
+  }
+  #mb {
+    display: block;
+  }
+  .hb > .btn {
+    display: none;
+  }
+  .hg,
+  .zn {
+    grid-template-columns: 1fr;
+  }
+  .sg {
+    grid-template-columns: 1fr;
+  }
+  .sv:nth-child(n) {
+    padding: 26px 0;
+    border-right: 0;
+  }
+  .rg {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ag,
+  .pg {
+    grid-template-columns: 1fr 1fr;
+  }
+  .fg {
+    grid-template-columns: 1fr;
+  }
+  .sec {
+    padding: 60px 0;
+  }
+  .px {
+    display: none;
+  }
+  .logo {
+    width: 96px;
+  }
+}
+@media (max-width: 520px) {
+  .rg,
+  .ag,
+  .pg,
+  .fm {
+    grid-template-columns: 1fr;
+  }
+  .fm .f {
+    grid-column: auto;
+  }
+  .hv {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100px;
+  }
+  .hv .a {
+    grid-row: auto;
+  }
+}
+@media (max-width: 900px) {
+  .rg {
+    columns: 2;
+  }
+}
+@media (max-width: 520px) {
+  .rg {
+    columns: 1;
+  }
+}
+@media (max-width: 900px) {
+  .hero .crop {
+    padding: 12px;
+  }
+  .cta .btn {
+    padding: 11px 16px;
+    font-size: 14px;
+  }
+  .hg {
+    gap: 16px;
+  }
+  .ey {
+    margin-bottom: 8px;
+  }
+  .zone {
+    margin-top: 12px;
+  }
+}
+@media (min-width: 901px) {
+  .pg {
+    position: relative;
+  }
+  .pg::before {
+    content: "";
+    position: absolute;
+    top: 19px;
+    left: 0;
+    height: 2px;
+    width: 0;
+    background: #02a6e3;
+    transition: width 1.8s 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .rv.in .pg::before {
+    width: 100%;
+  }
+  .pg div::before {
+    background: #011a4a;
+    padding-right: 14px;
+    z-index: 1;
+  }
+}
+@media (max-width: 900px) {
+  .rg {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+@media (max-width: 520px) {
+  .rg {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .rt figcaption {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 13px;
+  }
+}
+@media (hover: none), (pointer: coarse) {
+  #rm {
+    display: none;
+  }
+}
+@media (max-width: 900px) {
+}
+@media (max-width: 900px) {
+  .pg {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 24px;
+  }
+  .pg div {
+    padding-top: 66px;
+  }
+}
+@media (max-width: 520px) {
+  .pg {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .ag {
+    grid-template-columns: 1fr;
+  }
+}

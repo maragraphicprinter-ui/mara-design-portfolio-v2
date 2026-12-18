@@ -1,0 +1,346 @@
+{
+  "categories": [
+    {
+      "id": "logo",
+      "filtre": "Logos",
+      "etiquette": "Logo",
+      "cadrage": "contain",
+      "dossier": "images/realisations"
+    },
+    {
+      "id": "affiche",
+      "filtre": "Affiches",
+      "etiquette": "Affiche",
+      "cadrage": "cover",
+      "dossier": "images/portfolio"
+    },
+    {
+      "id": "flyer",
+      "filtre": "Flyers",
+      "etiquette": "Flyer",
+      "cadrage": "contain",
+      "dossier": "images/realisations"
+    },
+    {
+      "id": "depliant",
+      "filtre": "Dépliants",
+      "etiquette": "Dépliant",
+      "cadrage": "contain",
+      "dossier": "images/realisations"
+    },
+    {
+      "id": "brochure",
+      "filtre": "Brochures",
+      "etiquette": "Brochure",
+      "cadrage": "contain",
+      "dossier": "images/realisations"
+    },
+    {
+      "id": "carte",
+      "filtre": "Cartes (visite, fidélité, membre)",
+      "etiquette": "Carte",
+      "cadrage": "contain",
+      "dossier": "images/realisations"
+    },
+    {
+      "id": "cadre",
+      "filtre": "Cadres photo",
+      "etiquette": "Cadre photo",
+      "cadrage": "cover",
+      "dossier": "images/impressions"
+    },
+    {
+      "id": "signaletique",
+      "filtre": "Signalétique",
+      "etiquette": "Signalétique",
+      "cadrage": "cover",
+      "dossier": "images/portfolio"
+    },
+    {
+      "id": "branding",
+      "filtre": "Branding",
+      "etiquette": "Branding",
+      "cadrage": "contain",
+      "dossier": "images/realisations"
+    },
+    {
+      "id": "packaging",
+      "filtre": "Packaging",
+      "etiquette": "Packaging",
+      "cadrage": "cover",
+      "dossier": "images/impressions"
+    },
+    {
+      "id": "serigraphie",
+      "filtre": "Sérigraphie",
+      "etiquette": "Sérigraphie",
+      "cadrage": "cover",
+      "dossier": "images/produits"
+    },
+    {
+      "id": "sublimation",
+      "filtre": "Sublimation",
+      "etiquette": "Sublimation",
+      "cadrage": "cover",
+      "dossier": "images/produits"
+    },
+    {
+      "id": "personnalisation",
+      "filtre": "Personnalisation",
+      "etiquette": "Personnalisation",
+      "cadrage": "cover",
+      "dossier": "images/produits"
+    },
+    {
+      "id": "autre",
+      "filtre": "Autres",
+      "etiquette": "Autre",
+      "cadrage": "cover",
+      "dossier": "images/portfolio"
+    }
+  ],
+  "realisations": [
+    {
+      "titre": "Yade Saveurs",
+      "categorie": "affiche",
+      "image": "images/portfolio/yade-saveurs.webp"
+    },
+    {
+      "titre": "Mugs Bank of Africa · Ramadan Mubarak",
+      "categorie": "sublimation",
+      "image": "images/produits/mugs-bank-of-africa-ramadan-mubarak.webp"
+    },
+    {
+      "titre": "Panneau grand format · Sokhna Pene, championne",
+      "categorie": "affiche",
+      "image": "images/portfolio/panneau-grand-format-sokhna-pene-championne.webp"
+    },
+    {
+      "titre": "Étiquettes fa Beauté · gamme collagène",
+      "categorie": "packaging",
+      "image": "images/impressions/etiquettes-fa-beaute-gamme-collagene.webp"
+    },
+    {
+      "titre": "Le Bon Endroit",
+      "categorie": "affiche",
+      "image": "images/portfolio/le-bon-endroit.webp"
+    },
+    {
+      "titre": "World Organic · sérum capillaire et baume à barbe",
+      "categorie": "packaging",
+      "image": "images/impressions/world-organic-serum-capillaire-et-baume-a-barbe.webp"
+    },
+    {
+      "titre": "Délices Rapide",
+      "categorie": "affiche",
+      "image": "images/portfolio/delices-rapide.webp"
+    },
+    {
+      "titre": "Mugs Xarala personnalisés",
+      "categorie": "sublimation",
+      "image": "images/produits/mugs-xarala-personnalises.webp"
+    },
+    {
+      "titre": "Nissa Hijab",
+      "categorie": "affiche",
+      "image": "images/portfolio/nissa-hijab.webp"
+    },
+    {
+      "titre": "Rubans satin · Desserts et Douceurs",
+      "categorie": "personnalisation",
+      "image": "images/produits/rubans-satin-desserts-et-douceurs.webp"
+    },
+    {
+      "titre": "Dépliants · Amavision SUARL",
+      "categorie": "depliant",
+      "image": "images/realisations/depliants-amavision-suarl.webp",
+      "cadrage": "cover"
+    },
+    {
+      "titre": "Les Delices de Aicha · couverture",
+      "categorie": "depliant",
+      "image": "images/realisations/les-delices-de-aicha-couverture.webp"
+    },
+    {
+      "titre": "Les Delices de Aicha · menu",
+      "categorie": "depliant",
+      "image": "images/realisations/les-delices-de-aicha-menu.webp"
+    },
+    {
+      "titre": "Cadres photo · portraits",
+      "categorie": "cadre",
+      "image": "images/impressions/cadres-photo-portraits.webp"
+    },
+    {
+      "titre": "Cadres photo · portraits de famille",
+      "categorie": "cadre",
+      "image": "images/impressions/cadres-photo-portraits-de-famille.webp"
+    },
+    {
+      "titre": "Tirages photo encadrés · série",
+      "categorie": "cadre",
+      "image": "images/impressions/tirages-photo-encadres-serie.webp"
+    },
+    {
+      "titre": "Mugs « Bon Magal » · Oumy Sine",
+      "categorie": "sublimation",
+      "image": "images/produits/mugs-bon-magal-oumy-sine.webp"
+    },
+    {
+      "titre": "World Organic · huile de baobab",
+      "categorie": "packaging",
+      "image": "images/impressions/world-organic-huile-de-baobab.webp"
+    },
+    {
+      "titre": "World Organic · baumes corps, cheveux et barbe",
+      "categorie": "packaging",
+      "image": "images/impressions/world-organic-baumes-corps-cheveux-et-barbe.webp"
+    },
+    {
+      "titre": "Signalétique · ICORE Group",
+      "categorie": "signaletique",
+      "image": "images/portfolio/signaletique-icore-group.webp"
+    },
+    {
+      "titre": "Sacs mariage dorés · M. & Mme Sall",
+      "categorie": "personnalisation",
+      "image": "images/produits/sacs-mariage-dores-m-mme-sall.webp"
+    },
+    {
+      "titre": "Sac mariage · Mr & Mrs Thiam",
+      "categorie": "personnalisation",
+      "image": "images/produits/sac-mariage-mr-mrs-thiam.webp"
+    },
+    {
+      "titre": "Sac mariage · Mr & Mme Gaye",
+      "categorie": "personnalisation",
+      "image": "images/produits/sac-mariage-mr-mme-gaye.webp"
+    },
+    {
+      "titre": "Sac cadeau doré avec carte · Mr & Mme Lo",
+      "categorie": "personnalisation",
+      "image": "images/produits/sac-cadeau-dore-avec-carte-mr-mme-lo.webp"
+    },
+    {
+      "titre": "Sac première communion · rose",
+      "categorie": "personnalisation",
+      "image": "images/produits/sac-premiere-communion-rose.webp"
+    },
+    {
+      "titre": "Sac première communion · bleu",
+      "categorie": "personnalisation",
+      "image": "images/produits/sac-premiere-communion-bleu.webp"
+    },
+    {
+      "titre": "Sac thèse de pharmacie · Dr Awa Fall",
+      "categorie": "personnalisation",
+      "image": "images/produits/sac-these-de-pharmacie-dr-awa-fall.webp"
+    },
+    {
+      "titre": "Sac non tissé · Gamou 2024",
+      "categorie": "personnalisation",
+      "image": "images/produits/sac-non-tisse-gamou-2024.webp"
+    },
+    {
+      "titre": "Sacs non tissés · Be ShiC",
+      "categorie": "personnalisation",
+      "image": "images/produits/sacs-non-tisses-be-shic.webp"
+    },
+    {
+      "titre": "Bouteille personnalisée · remerciements",
+      "categorie": "personnalisation",
+      "image": "images/produits/bouteille-personnalisee-remerciements.webp"
+    },
+    {
+      "titre": "Rubans satin · RIHA",
+      "categorie": "personnalisation",
+      "image": "images/produits/rubans-satin-riha.webp"
+    },
+    {
+      "titre": "Rubans satin · Chic & Class",
+      "categorie": "personnalisation",
+      "image": "images/produits/rubans-satin-chic-class.webp"
+    },
+    {
+      "titre": "Étiquettes · Les Délices de Youma",
+      "categorie": "packaging",
+      "image": "images/impressions/etiquettes-les-delices-de-youma.webp"
+    },
+    {
+      "titre": "World Organic · baume corps et cheveux",
+      "categorie": "packaging",
+      "image": "images/impressions/world-organic-baume-corps-et-cheveux.webp"
+    },
+    {
+      "titre": "Triptyque photo · panneaux découpés",
+      "categorie": "cadre",
+      "image": "images/impressions/triptyque-photo-panneaux-decoupes.webp"
+    },
+    {
+      "titre": "Planche de cadres photo",
+      "categorie": "cadre",
+      "image": "images/impressions/planche-de-cadres-photo.webp"
+    },
+    {
+      "titre": "Kébé Fashion",
+      "categorie": "logo",
+      "image": "images/realisations/kebe-fashion.webp"
+    },
+    {
+      "titre": "Délices Rapide",
+      "categorie": "logo",
+      "image": "images/realisations/delices-rapide.webp"
+    },
+    {
+      "titre": "La Zeinab Parfums",
+      "categorie": "logo",
+      "image": "images/realisations/la-zeinab-parfums.webp"
+    },
+    {
+      "titre": "AME · Al Maktoum Élevage",
+      "categorie": "logo",
+      "image": "images/realisations/ame-al-maktoum-elevage.webp"
+    },
+    {
+      "titre": "MARA DESIGN · identité de l’entreprise",
+      "categorie": "logo",
+      "image": "images/realisations/mara-design-identite-de-lentreprise.webp"
+    },
+    {
+      "titre": "Cartes Keralove (soins capillaires)",
+      "categorie": "carte",
+      "image": "images/realisations/cartes-keralove-soins-capillaires.webp",
+      "video": "videos/cartes-keralove-soins-capillaires.mp4"
+    },
+    {
+      "titre": "Sacs Bishop Cosmétique",
+      "categorie": "packaging",
+      "image": "images/impressions/sacs-bishop-cosmetique.webp",
+      "video": "videos/sacs-bishop-cosmetique.mp4"
+    },
+    {
+      "titre": "Pot en céramique (sublimation)",
+      "categorie": "sublimation",
+      "image": "images/produits/pot-en-ceramique-sublimation.webp",
+      "video": "videos/pot-en-ceramique-sublimation.mp4"
+    },
+    {
+      "titre": "Tasse sur plateau (sublimation)",
+      "categorie": "sublimation",
+      "image": "images/produits/tasse-sur-plateau-sublimation.webp",
+      "video": "videos/tasse-sur-plateau-sublimation.mp4"
+    },
+    {
+      "titre": "Gourde isotherme (sublimation)",
+      "categorie": "sublimation",
+      "image": "images/produits/gourde-isotherme-sublimation.webp",
+      "video": "videos/gourde-isotherme-sublimation.mp4"
+    },
+    {
+      "titre": "Sacs Be ShiC",
+      "categorie": "personnalisation",
+      "image": "images/produits/sacs-be-shic.webp",
+      "video": "videos/sacs-be-shic.mp4"
+    }
+  ]
+}

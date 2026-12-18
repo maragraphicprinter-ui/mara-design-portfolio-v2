@@ -1,0 +1,2 @@
+Placez ici les images de vos promotions (format conseillé : .webp ou .jpg, 1200 px de large maximum).
+Indiquez ensuite le chemin de l'image dans data/promotions.json, par exemple : "image": "images/promotions/offre-mugs.webp"

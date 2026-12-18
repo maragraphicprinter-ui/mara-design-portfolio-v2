@@ -1,0 +1,11 @@
+{
+  "promotions": [],
+  "modele_a_copier": {
+    "titre": "Mugs personnalisés : offre de rentrée",
+    "description": "Texte court qui présente l’offre.",
+    "offre": "Ce que le client obtient (remise, cadeau…)",
+    "image": "images/promotions/nom-du-fichier.webp",
+    "debut": "2027-01-01",
+    "fin": "2027-01-31"
+  }
+}
